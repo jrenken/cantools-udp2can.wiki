@@ -1,6 +1,6 @@
 ### Building a toolchain for Can2Web
 
-Can2Web runs a µCLibc based Linux with a 2.6.20 Kernel. For building software a custumized toolchain is needed. Synertronix offer on their website a buildroot and necessary patches.
+Can2Web runs a µCLibc based Linux with a 2.6.20 Kernel. For building software a custumized toolchain is needed. Synertronix offers on their website a buildroot and necessary patches.
 
 #### How it works:
 
